@@ -12,5 +12,5 @@
 #### Mobile Endpoints
 ---
 * POST '/mobile-register' Will create new user based on request object data.  Will return an error if the email is already in use.  Will return a success message with the user's id on successful user creation.
-* POST '/login' Will check user data supplied by request object against registered users, returning an error if not found and returning a success message with the user's id on successful login.
-* POST '/mobile-data' Will accept JSON input of HealthKit data, storing it to the database
+* POST '/mobile-login' Will check user data supplied by request object against registered users, returning an error if not found and returning a success message with the user's id on successful login.
+* POST '/mobile-data' Will accept JSON input of HealthKit data, storing it to the database and echoing the stored data back to client.
